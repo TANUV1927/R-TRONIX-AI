@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R-TRONIX AI | Activity Intelligence</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+<header><div class="brand"><span class="logo">R</span><div><b>R-TRONIX <i>AI</i></b><small>MOVE SMARTER. TRACK BETTER.</small></div></div><span class="live">● SYSTEM READY</span></header>
+<section class="hero"><div><p class="eyebrow">YOUR PERSONAL MOVEMENT INTELLIGENCE</p><h1>Every move<br><em>moves you forward.</em></h1><p class="muted">Record your activity. Understand your progress. Build a stronger routine.</p></div><div class="orb">R<span>AI</span></div></section>
+<section class="stats">
+ <article><small>ACTIVE TIME</small><strong id="minutes">0 <small>min</small></strong><span>Selected period</span></article>
+ <article><small>DISTANCE</small><strong id="distance">0.0 <small>km</small></strong><span>Total distance</span></article>
+ <article><small>CALORIES</small><strong id="calories">0</strong><span>Estimated energy</span></article>
+ <article><small>SESSIONS</small><strong id="sessions">0</strong><span>Activities recorded</span></article>
+</section>
+<div class="columns">
+<section class="panel"><div class="panel-head"><div><p class="eyebrow">ACTIVITY LOGGER</p><h2>Log a movement</h2></div><span class="pill">MANUAL ENTRY</span></div>
+<form id="activityForm">
+<label>Activity type<select id="type"><option>Walking</option><option>Running</option><option>Cycling</option><option>Other</option></select></label>
+<div class="two"><label>Duration (minutes)<input id="duration" type="number" min="1" max="1440" value="30" required></label><label>Distance (km)<input id="dist" type="number" min="0" step=".01" value="0"></label></div>
+<label>Estimated calories<input id="cal" type="number" min="0" value="0"></label>
+<button class="primary">＋ Add activity</button><p id="notice" class="notice"></p>
+</form></section>
+<section class="panel"><div class="panel-head"><div><p class="eyebrow">WEEKLY INTELLIGENCE</p><h2>Your activity mix</h2></div><span class="pill">LAST 7 DAYS</span></div><div id="bars" class="bars"></div><div id="mix" class="mix muted">No activity data yet.</div></section>
+</div>
+<section class="panel history"><div class="panel-head"><div><p class="eyebrow">YOUR JOURNEY</p><h2>Recent activity</h2></div><button id="refresh" class="secondary">Refresh data ↻</button></div><div id="list" class="list">Loading activity…</div></section>
+<footer>R-TRONIX AI <span>Prototype • Activity estimates are not medical measurements.</span><label>API <input id="api" value="http://localhost:8000"></label><button id="saveApi" class="secondary">Save</button></footer>
+</div><script src="app.js"></script>
+</body></html>
