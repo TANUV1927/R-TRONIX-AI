@@ -1,4 +1,4 @@
-let API=localStorage.getItem("rtronix_api")||"http://localhost:8000";
+let API=localStorage.getItem("rtronix_api")||"https://your-backend.onrender.com";
 const $=id=>document.getElementById(id);
 $("api").value=API;
 $("saveApi").onclick=()=>{API=$("api").value.replace(/\/$/,"");localStorage.setItem("rtronix_api",API);load();};
